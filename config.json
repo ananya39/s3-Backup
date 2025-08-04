@@ -1,0 +1,6 @@
+{
+  "directory_to_backup": "C:/Users/anany/Downloads/Impfiles",
+  "s3_bucket": "ananya-s3-bucketnew",
+  "s3_prefix": "backup-folder/",
+  "log_file": "logs/backup.log"
+}
